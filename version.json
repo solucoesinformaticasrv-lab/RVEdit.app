@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.9.1",
+  "versionCode": 22,
+  "versionName": "0.9.2",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "6fec6932e8ddafcbeb009c2d7e9be0bf3740d6de9ab5d5a2b95e7f9c53c48d0b",
-  "notes": "Notificações com som e um aviso sonoro ao programar uma mensagem. Texto do alerta do banco mais curto: use o botão RVEdit no painel rápido para pausar e reativar."
+  "sha256": "242c07b2baf74f2b02b1daf9cc3b1a0f573b9e7b864718c1cf9b5fb7c764fe3f",
+  "notes": "Envio para vários contatos de uma vez (até 5 por vez), uma única notificação por programação e seleção de contatos muito mais rápida."
 }
