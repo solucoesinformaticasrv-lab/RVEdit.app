@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.9.2",
+  "versionCode": 23,
+  "versionName": "0.9.3",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "242c07b2baf74f2b02b1daf9cc3b1a0f573b9e7b864718c1cf9b5fb7c764fe3f",
-  "notes": "Envio para vários contatos de uma vez (até 5 por vez), uma única notificação por programação e seleção de contatos muito mais rápida."
+  "sha256": "91328423ecdcf229021f261d427dd9265869bab4cfd225aa66c47308c75751f9",
+  "notes": "Envio para vários contatos de uma vez: agora o RVEdit marca o contato encontrado na busca do WhatsApp corretamente."
 }
