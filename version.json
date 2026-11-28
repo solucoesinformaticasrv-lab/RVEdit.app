@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.9.4",
+  "versionCode": 25,
+  "versionName": "0.9.5",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "b67e994b363f089ef8d59f91f1aeb2000107a80263ca8b2a1d8c0d728fd11a0e",
-  "notes": "Envio para vários contatos de uma vez: o RVEdit agora toca no contato encontrado na busca do WhatsApp."
+  "sha256": "b933e86bd0264359b139f75dff6430ed5bf6243678d51d4f0b9d0e315d477890",
+  "notes": "Envio em lote agora toca também no botão de enviar da tela final. Novo ajuste: velocidade dos toques (lenta, normal, rápida)."
 }
