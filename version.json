@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.9.5",
+  "versionCode": 27,
+  "versionName": "0.9.7",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "b933e86bd0264359b139f75dff6430ed5bf6243678d51d4f0b9d0e315d477890",
-  "notes": "Envio em lote agora toca também no botão de enviar da tela final. Novo ajuste: velocidade dos toques (lenta, normal, rápida)."
+  "sha256": "e6e1639aae6a4e6f249a00ec6332084fa49fb9e14aa1c92166a32727d2e7bc21",
+  "notes": "Escolha mais segura entre WhatsApp principal e clone, envio em lote mais estável e volta para o app anterior ao terminar."
 }
