@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.9.8",
+  "versionCode": 29,
+  "versionName": "0.9.9",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "8db6ec077f8711641761ca590e925e20416545f3cbbbcbb901930b7d79d78fe6",
-  "notes": "Se você sair do WhatsApp no meio de um envio (gesto de início), o RVEdit retoma sozinho em poucos segundos, sem enviar duas vezes."
+  "sha256": "fb03dc1976c8fa760eefb33f87e22d812b0762743ba9ee1c83d3ffdbb93bce48",
+  "notes": "Agora o RVEdit reconhece qual é o WhatsApp clone pelo ícone ou pelo nome e nunca envia pelo WhatsApp errado: se não tiver certeza, não envia."
 }
