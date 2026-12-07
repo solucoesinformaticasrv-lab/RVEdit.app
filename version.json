@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.9.11",
+  "versionCode": 32,
+  "versionName": "0.9.12",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "4ce2710a4686b84a7784bfbd674230578f77a9eae9a9817a06d9b6e6f8156ff5",
-  "notes": "Corrige o envio pelo WhatsApp Business (botão \"Enviar\" da segunda tela) e a tela dividida do Samsung: o RVEdit sai da tela dividida e reabre o WhatsApp se ele não aparecer."
+  "sha256": "10757e237b15005819022b6d7a525be8c540d16bc47dc501c8bba11fcd0fc536",
+  "notes": "Volta ao funcionamento da versão 0.9.10 (a 0.9.11 apresentou falhas)."
 }
