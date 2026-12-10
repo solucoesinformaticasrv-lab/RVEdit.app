@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.9.12",
+  "versionCode": 33,
+  "versionName": "0.9.13",
   "url": "https://solucoesinformaticasrv-lab.github.io/RVEdit.app/rvedit.apk",
-  "sha256": "10757e237b15005819022b6d7a525be8c540d16bc47dc501c8bba11fcd0fc536",
-  "notes": "Volta ao funcionamento da versão 0.9.10 (a 0.9.11 apresentou falhas)."
+  "sha256": "480dc4aa7e8932147775d718753b566a8ad39824e30dd5f462ed2e60c35d8c19",
+  "notes": "Corrige o envio pelo WhatsApp clone quando outro app (como o Instagram) estava aberto na hora do envio."
 }
